@@ -71,7 +71,8 @@ copy_mosey() {
 
     # Set built with mosey support flag
     if [ -f "$PN_BUILD/vars.sh" ]; then
-        sed -i "s/BUILT_WITH_MOSEY_SUPPORT=0/BUILT_WITH_MOSEY_SUPPORT=1/g" "$PN_BUILD/vars.sh"
+        sed -i.bak "s/BUILT_WITH_MOSEY_SUPPORT=0/BUILT_WITH_MOSEY_SUPPORT=1/g" "$PN_BUILD/vars.sh"
+        rm -f "$PN_BUILD/vars.sh.bak"
     fi
 }
 

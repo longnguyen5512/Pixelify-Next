@@ -81,8 +81,9 @@ static bool isExcluded(const std::string& package) {
         "com.google.android.GoogleCamera",
         "com.google.android.apps.cameralite",
         "com.google.android.apps.motionsense.bridge",
-        "com.google.android.gms.chimera",
-        "com.google.android.gms.update",
+        "com.google.android.gms",
+        "com.android.vending",
+        "com.eltavine.duckdetector",
         "com.android.camera",
         "com.google.android.xx",
     };
