@@ -35,11 +35,11 @@ idea.module {
 
 ext {
     min_sdk = 23
-    target_sdk = 33
+    target_sdk = 35
     minSdkVersion = 23
-    targetSdkVersion = 34
-    buildToolsVersion = '30.0.3'
-    ndkVersion = '25.2.9519653'
+    targetSdkVersion = 35
+    buildToolsVersion = '35.0.1'
+    ndkVersion = '27.2.12479018'
     outDir = file("$rootDir/out")
 }
 

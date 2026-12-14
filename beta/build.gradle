@@ -31,7 +31,7 @@ android {
             }
         }
         ndk {
-          abiFilters "arm64-v8a", "armeabi-v7a"
+          abiFilters "arm64-v8a"
         }
     }
     buildFeatures {
@@ -54,7 +54,7 @@ afterEvaluate {
         def zipNamenovk = "${magiskModuleId.replace('_', '-')}-BETA-${moduleVersion}-no-VK.zip"
         def magiskDir = file("$outDir/magisk_module_beta_$variantLowered")
         def templatePath = file("$betaPath/module")
-        def types = [Instance1: 'arm64-v8a', Instance2: 'armeabi-v7a',Instance3: 'x86',Instance4: 'x86_64']
+        def types = [Instance1: 'arm64-v8a']
         def nativeOutDir = file("$rootDir/riru/build/intermediates/cmake/$variant.name/obj")
 
         createVariantTasks(

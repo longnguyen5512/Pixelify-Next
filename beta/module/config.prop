@@ -21,12 +21,15 @@ BACKUP_GOOGLE_PHOTOS=1
 # Pixel 5/6 Spoofing
 ENABLE_PIXEL_SPOOFING=0
 
+# Never globally spoof model/fingerprint (breaks BRENE / AlwaysStrong / DuckDetector)
+GLOBAL_SPOOFING=0
+
 # 1 - spoof to pixel 5
 # 0 - spoof to pixel 6 pro
 TARGET_USES_PIXEL5_SPOOF=1
 
-# Install Device Personalistaion Services
-ENABLE_DPS=1
+# Install Device Personalistaion Services (already installed via NikGapps on Pixel 5)
+ENABLE_DPS=0
 
 # Download Install Device Personalistaion Services new backup if available
 UPDATE_DPS=1
@@ -165,7 +168,7 @@ INSTALL_JOURNAL=0
 GEMINI_BOOTANIMATION=0
 
 #Quick share extension
-QUICK_SHARE=0
+QUICK_SHARE=1
 
 #Pixel apps
 PIXEL_APPS=0
